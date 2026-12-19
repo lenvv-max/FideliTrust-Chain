@@ -1,0 +1,40 @@
+{
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "adapter": "slm/adapters/Qwen_Qwen2.5-1.5B-Instruct",
+ "data": "reports.jsonl",
+ "four_bit": true,
+ "n": 2000,
+ "precision": 0.8643042350907519,
+ "recall": 1.0,
+ "specificity": 0.843,
+ "f1": 0.9272137227630969,
+ "recall_by_kind": {
+  "1": 1.0,
+  "2": 1.0,
+  "3": 1.0
+ },
+ "unseen_templates": {
+  "n": 815,
+  "precision": 0.8765690376569037,
+  "recall": 1.0,
+  "specificity": 0.851010101010101,
+  "f1": 0.9342251950947603
+ },
+ "unseen_runs": {
+  "n": 1033,
+  "precision": 0.8654485049833887,
+  "recall": 1.0,
+  "specificity": 0.841796875,
+  "f1": 0.9278717720391807
+ },
+ "unseen_both": {
+  "n": 410,
+  "precision": 0.8838174273858921,
+  "recall": 1.0,
+  "specificity": 0.8578680203045685,
+  "f1": 0.9383259911894273
+ },
+ "mean_latency_ms": 289.5148370950383,
+ "p95_latency_ms": 407.507727999473,
+ "peak_vram_gb": 1.33892864
+}

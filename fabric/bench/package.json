@@ -1,0 +1,8 @@
+{
+  "name": "fidelitrust-fabric-bench",
+  "version": "1.0.0",
+  "private": true,
+  "main": "bench.js",
+  "engines": { "node": ">=18" },
+  "dependencies": { "@grpc/grpc-js": "^1.10.0", "@hyperledger/fabric-gateway": "^1.7.0" }
+}

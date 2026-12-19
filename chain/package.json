@@ -1,0 +1,2 @@
+{ "name": "fidelitrust-chain-e3", "version": "1.0.0", "type": "module", "private": true,
+  "dependencies": { "solc": "0.8.26", "ganache": "^7.9.2", "ethers": "^6.13.0" } }

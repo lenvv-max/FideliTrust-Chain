@@ -1,0 +1,93 @@
+{
+ "peer_image": "hyperledger/fabric-peer:latest",
+ "audit": {
+  "valid_accepted": 0,
+  "tampered_rejected": 0,
+  "proof_depth": 10,
+  "leaves": 780
+ },
+ "ops": {
+  "register": {
+   "tps_bulk": 482.555549863033,
+   "conc_bulk": 100,
+   "mean_ms_bulk": 202.5898381495454,
+   "p95_ms_bulk": 344.64744200000007,
+   "mean_ms_single": 202.5898381495454,
+   "p95_ms_single": 344.64744200000007,
+   "kib_per_tx": 4.7905415482954545,
+   "errors": 0
+  },
+  "update": {
+   "tps_bulk": 537.1133171442411,
+   "conc_bulk": 100,
+   "mean_ms_bulk": 183.03033768899974,
+   "p95_ms_bulk": 273.87660999999935,
+   "mean_ms_single": 2035.7373751499995,
+   "p95_ms_single": 2044.4671579999995,
+   "kib_per_tx": 4.8407041015625,
+   "errors": 0
+  },
+  "anchor": {
+   "tps_bulk": 576.7628245368969,
+   "conc_bulk": 100,
+   "mean_ms_bulk": 170.24458271999998,
+   "p95_ms_bulk": 234.19305799998983,
+   "mean_ms_single": 2034.4594208499996,
+   "p95_ms_single": 2042.6793529999995,
+   "kib_per_tx": 4.7324990234375,
+   "errors": 0
+  },
+  "gate": {
+   "tps_bulk": 584.6343559012922,
+   "conc_bulk": 100,
+   "mean_ms_bulk": 168.0260763554995,
+   "p95_ms_bulk": 231.34600700001465,
+   "mean_ms_single": 2034.9406660000009,
+   "p95_ms_single": 2045.0041419999907,
+   "kib_per_tx": 4.7169404296875,
+   "errors": 0
+  },
+  "log": {
+   "tps_bulk": 570.7533242595613,
+   "conc_bulk": 100,
+   "mean_ms_bulk": 171.63434086249958,
+   "p95_ms_bulk": 226.5928080000158,
+   "mean_ms_single": 2033.5749923500014,
+   "p95_ms_single": 2041.9471229999908,
+   "kib_per_tx": 4.64941015625,
+   "errors": 0
+  },
+  "verify": {
+   "tps_bulk": 640.3124601865306,
+   "conc_bulk": 10,
+   "mean_ms_bulk": 15.361606600000668,
+   "p95_ms_bulk": 21.369164999981876,
+   "mean_ms_single": 15.361606600000668,
+   "p95_ms_single": 21.369164999981876,
+   "kib_per_tx": null,
+   "errors": 0
+  },
+  "canexec": {
+   "tps_bulk": 1219.2386619018573,
+   "conc_bulk": 10,
+   "mean_ms_bulk": 8.034093994999857,
+   "p95_ms_bulk": 11.9595290000143,
+   "mean_ms_single": 8.034093994999857,
+   "p95_ms_single": 11.9595290000143,
+   "kib_per_tx": null,
+   "errors": 0
+  }
+ },
+ "projection_S5_one_seed": {
+  "selective": {
+   "transactions": 1411.4,
+   "commit_time_s": 2.5634682283107986,
+   "ledger_mib": 6.619707743263245
+  },
+  "full_logging": {
+   "transactions": 224640.0,
+   "commit_time_s": 393.58509263424025,
+   "ledger_mib": 1019.9643530273438
+  }
+ }
+}

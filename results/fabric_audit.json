@@ -1,0 +1,10 @@
+{
+ "checked": 60,
+ "valid_accepted": 60,
+ "tampered_rejected": 60,
+ "proof_depth": 10,
+ "canExecute_level2": "true",
+ "canExecute_after_downgrade": "false",
+ "out_of_range_rejected": true,
+ "peer_image": "hyperledger/fabric-peer:latest"
+}

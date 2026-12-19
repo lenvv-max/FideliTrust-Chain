@@ -1,0 +1,10 @@
+{
+  "name": "fidelitrust-chaincode",
+  "version": "1.0.0",
+  "description": "FideliTrust-Chain trust registry and evidence anchoring for Hyperledger Fabric",
+  "main": "index.js",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "fabric-chaincode-node start" },
+  "dependencies": { "fabric-contract-api": "~2.5.0", "fabric-shim": "~2.5.0" },
+  "license": "MIT"
+}

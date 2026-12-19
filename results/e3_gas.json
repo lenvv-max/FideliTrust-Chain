@@ -1,0 +1,18 @@
+{
+ "deploy": {
+  "FideliTrustChain": 677289,
+  "FullEvidenceLog": 298421
+ },
+ "registerService": 70409,
+ "updateTrustState": 32383.6,
+ "setAssetGate": 34554.5,
+ "anchorBatch": 76047.8,
+ "batch_leaves": 720,
+ "proof_depth": 10,
+ "verify_valid_all_true": true,
+ "verify_tampered_all_false": true,
+ "verifyRecord_gas": 32285.6,
+ "logStored": 50763.16,
+ "logEvent": 26252.88,
+ "canExecute_example": false
+}
