@@ -11,6 +11,7 @@ node_modules/
 # Downloaded datasets (fetched by run_all.sh)
 data/skab/
 data/tep/
+data/batadal/
 
 # Large model files (QLoRA adapters, HF cache)
 slm/adapters/

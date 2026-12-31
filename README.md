@@ -63,6 +63,8 @@ latency, throughput and ledger growth per transaction type; writes `results/fabr
 | `experiments/e5_sensitivity.py` | one-factor-at-a-time sensitivity: lambda_down, lambda_up, w_S, alpha_g, share of colluding raters, number of insiders (theta recalibrated each time) |
 | `experiments/e6_stats.py` | Table 2 with 10 seeds: pooled rates with 95% cluster-bootstrap CIs, paired Wilcoxon signed-rank tests vs each baseline, Holm correction; writes `results/e6_table.tex` |
 | `experiments/e7_scale.py` | scalability with K = 12 to 480 services (8:3:1 population): oracle CPU time, on-chain transactions and gas per 1,000 records, proof depth, ATK/UER/LHR |
+| `experiments/e8_batadal.py` | second benchmark with real attacks: BATADAL (C-Town water network). Download the three CSV files from batadal.net into `data/batadal/`; attack windows from Taormina et al. (2018); reports TPR/FPR/F1, time to detection and the BATADAL score |
+| `fidelitrust/baselines_ext.py` | B4 BC-Trust-style (after Kouicem et al. 2022) and B5 PoA authentication counter (after Sasikumar et al. 2023), re-implemented from the published descriptions; thresholds calibrated like ours; evaluated in `e6_stats.py` |
 | `fidelitrust/extend.py` | shared helpers (cached worlds, per-run counts, bootstrap, stealth direction) |
 
 ## Licence
