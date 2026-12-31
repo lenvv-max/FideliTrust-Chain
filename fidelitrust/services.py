@@ -14,6 +14,16 @@ IS_MAL = np.array([0] * N_HONEST + [1] * N_MAL + [1] * N_OUT, bool)
 HAS_CRED = np.array([1] * (N_HONEST + N_MAL) + [0] * N_OUT, bool)
 
 
+def set_population(n_honest=8, n_mal=3, n_out=1):
+    """Change the service population (used by the sensitivity study). Functions read these module globals,
+    so scripts must refer to services.K / services.N_HONEST after calling this."""
+    global N_HONEST, N_MAL, N_OUT, K, IS_MAL, HAS_CRED
+    N_HONEST, N_MAL, N_OUT = n_honest, n_mal, n_out
+    K = n_honest + n_mal + n_out
+    IS_MAL = np.array([0] * n_honest + [1] * n_mal + [1] * n_out, bool)
+    HAS_CRED = np.array([1] * (n_honest + n_mal) + [0] * n_out, bool)
+
+
 @dataclass
 class Scenario:
     name: str

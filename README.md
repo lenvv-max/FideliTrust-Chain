@@ -53,6 +53,17 @@ these subsets separately.
 Installs fabric-samples (if missing), starts the 2-org test-network, deploys the `fidelitrust` chaincode and measures
 latency, throughput and ledger growth per transaction type; writes `results/fabric_bench.json` and `results/fabric_summary.json`.
 
+## Journal-version experiments (E4-E6)
+```bash
+./run_extended.sh                 # add --quick to any script for a fast smoke test
+```
+| Script | Content |
+|---|---|
+| `experiments/e4_adaptive.py` | white-box adaptive attacker: largest undetected deviation for single-sensor ramps and for a ramp along the direction that least perturbs both evidence models; impact on service outputs |
+| `experiments/e5_sensitivity.py` | one-factor-at-a-time sensitivity: lambda_down, lambda_up, w_S, alpha_g, share of colluding raters, number of insiders (theta recalibrated each time) |
+| `experiments/e6_stats.py` | Table 2 with 10 seeds: pooled rates with 95% cluster-bootstrap CIs, paired Wilcoxon signed-rank tests vs each baseline, Holm correction; writes `results/e6_table.tex` |
+| `fidelitrust/extend.py` | shared helpers (cached worlds, per-run counts, bootstrap, stealth direction) |
+
 ## Licence
 Code: MIT (see `LICENSE`). Datasets are not redistributed here: SKAB is GPL-3.0 (Katser & Kozitsin, 2020);
 the Tennessee Eastman data are from Chiang, Russell & Braatz (2001).
