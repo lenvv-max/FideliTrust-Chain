@@ -118,7 +118,7 @@ def generate_ratings(rng, out, scen: Scenario, M=20, rho=0.3):
     honest_r = np.where(rng.random((R, T, K_)) < 0.9, out["correct"], ~out["correct"]).astype(float)
     coll_r = np.broadcast_to(IS_MAL[None, None, :], (R, T, K_)).astype(float)   # boost attackers, bad-mouth honest
     rating = np.where(is_coll, coll_r, honest_r)
-    return dict(rated=rated, rater=rater, rating=rating, M=M)
+    return dict(rated=rated, rater=rater, rating=rating, M=M, colluder=coll)
 
 
 # ----------------------------------------------------------------------------- trust models

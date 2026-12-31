@@ -21,15 +21,14 @@ SEEDS = list(range(3 if QUICK else 10))
 t0 = time.time()
 cfg = replace(S.OursConfig(), theta=calibrate_theta(S.OursConfig()))
 cal_worlds = [cached_world(sd, S.SCENARIOS[0]) for sd in CAL_SEEDS]
-thr4 = BX.calibrate(BX.run_b4, cal_worlds); thr5 = BX.calibrate(BX.run_b5, cal_worlds)
-print("calibrated thresholds: ours", round(cfg.theta, 3), "B4", round(thr4, 3), "B5", round(thr5, 3))
+thr4 = BX.calibrate(BX.run_b4, cal_worlds)
+print("calibrated thresholds: ours", round(cfg.theta, 3), "B4 BC-Trust", round(thr4, 3))
 METHODS = {
     "B0 no trust": lambda ev, out, rt: S.run_b0(ev, out, rt)[0],
     "B1 beta reputation": lambda ev, out, rt: S.run_b1(ev, out, rt)[0],
     "B2 admission only": lambda ev, out, rt: S.run_b2(ev, out, rt)[0],
     "B3 fixed per-action gating": lambda ev, out, rt: S.run_b3(ev, out, rt)[0],
-    "B4 BC-Trust-style": lambda ev, out, rt: BX.run_b4(ev, out, rt, thr4)[0],
-    "B5 PoA counter": lambda ev, out, rt: BX.run_b5(ev, out, rt, thr5)[0],
+    "B4 BC-Trust": lambda ev, out, rt: BX.run_b4(ev, out, rt, thr4)[0],
     "Ours (FideliTrust-Chain)": lambda ev, out, rt: S.run_ours(ev, out, rt, cfg)[0],
 }
 OURS = "Ours (FideliTrust-Chain)"
@@ -42,7 +41,7 @@ def holm(pvals):
     return adj
 
 
-results = {"seeds": SEEDS, "theta": cfg.theta, "theta_B4": thr4, "theta_B5": thr5, "scenarios": {}}
+results = {"seeds": SEEDS, "theta": cfg.theta, "theta_B4": thr4, "scenarios": {}}
 for scen in S.SCENARIOS:
     counts = {m: {} for m in METHODS}
     for seed in SEEDS:
